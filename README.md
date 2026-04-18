@@ -33,7 +33,7 @@ fraud-detection-project/
 ________________________________________
 ⚙️ How to Run the Project
 1.	Clone the repository: 
-git clone https://github.com/your-username/fraud-detection-project.git
+git clone https://github.com/TUSHAR07-PROG/fraud-detection-project.git
 2.	Navigate to the project folder: 
 cd fraud-detection-project
 3.	Install the required dependencies: 
